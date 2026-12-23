@@ -1,0 +1,4 @@
+wait:700
+text:@OUT@/selftest.s0.txt
+shot:@OUT@/selftest.png
+quit

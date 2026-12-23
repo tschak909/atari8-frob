@@ -1,0 +1,36 @@
+wait:300
+text:@OUT@/mac65.m0.txt
+"10__*=$9000" RET
+"20__.OPT_OBJ" RET
+"30_ST_LDA_#$5A" RET
+"40__STA_$80" RET
+"50_LP_INC_$81" RET
+"60__LDA_$81" RET
+"70__STA_$9FF0" RET
+"80__JMP_LP" RET
+"90__*=$9FFC" RET
+"100__.WORD_ST" RET
+"110__.WORD_ST" RET
+"ASM" RET wait:200
+text:@OUT@/mac65.m1.txt
+SELRESET wait:200
+text:@OUT@/mac65.m2.txt
+"D_9000" RET wait:20
+text:@OUT@/mac65.m3.txt
+"R" RET wait:60
+text:@OUT@/mac65.m4.txt
+"X" RET wait:30
+"L_D:FROBTEST.BIN" RET wait:400
+text:@OUT@/mac65.m5.txt
+"R" RET wait:60
+"SV_D:OUT.BIN" RET wait:400
+text:@OUT@/mac65.m6.txt
+"Q" RET wait:200
+"LIST" RET wait:60
+text:@OUT@/mac65.m7.txt
+"DOS" RET wait:400
+text:@OUT@/mac65.m8.txt
+"K" RET wait:30
+"D:K.BIN,9000,9FFF" RET wait:400
+text:@OUT@/mac65.m9.txt
+quit

@@ -1,0 +1,36 @@
+wait:200
+"B_905A" RET wait:30
+text:@OUT@/cmds.c0.txt
+"N" RET wait:30
+text:@OUT@/cmds.c1.txt
+"B_905A" RET wait:5
+"B_9010" RET wait:5
+"G" RET wait:30
+"B_905A" RET wait:5
+"G" RET wait:30
+"S" RET wait:30
+text:@OUT@/cmds.c2.txt
+"RA_77" RET wait:10
+text:@OUT@/cmds.c3.txt
+"W_85_42" RET wait:20
+text:@OUT@/cmds.c4.txt
+"E_9FF8_AB_CD" RET wait:5
+"M_9FF8" RET wait:10
+text:@OUT@/cmds.c5.txt
+"K" RET wait:5
+text:@OUT@/cmds.c6.txt
+"C_55" RET wait:5
+"G" RET wait:40
+"B_9010" RET wait:30
+text:@OUT@/cmds.c7.txt
+"O" RET wait:5
+text:@OUT@/cmds.c8.txt
+"O" RET wait:5
+text:@OUT@/cmds.c9.txt
+"A" RET wait:5
+text:@OUT@/cmds.c10.txt
+"A" RET wait:5
+text:@OUT@/cmds.c11.txt
+"Q" RET wait:90
+text:@OUT@/cmds.c12.txt
+quit

@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Frob")(type "KiCad")(uri "${KIPRJMOD}/Frob.pretty")(options "")(descr "project footprints"))
+)

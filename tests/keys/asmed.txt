@@ -1,0 +1,25 @@
+wait:300
+text:@OUT@/asmed.a0.txt
+"10__*=\$9000" RET
+"20__.OPT_OBJ" RET
+"30_ST_LDA_#\$5A" RET
+"40__STA_\$80" RET
+"50_LP_INC_\$81" RET
+"60__LDA_\$81" RET
+"70__STA_\$9FF0" RET
+"80__JMP_LP" RET
+"90__*=\$9FFC" RET
+"100__.WORD_ST" RET
+"110__.WORD_ST" RET
+"ASM" RET wait:200
+text:@OUT@/asmed.a1.txt
+SELRESET wait:200
+"D_9000" RET wait:20
+text:@OUT@/asmed.a2.txt
+"M_9FF8" RET wait:20
+text:@OUT@/asmed.a3.txt
+"R" RET wait:60
+text:@OUT@/asmed.a4.txt
+"Q" RET wait:120
+text:@OUT@/asmed.a5.txt
+quit

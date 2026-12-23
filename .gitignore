@@ -1,0 +1,14 @@
+*.o
+*.lbl
+*.map
+emu/build/
+firmware/build/
+debugger/frobdbg.bin
+stub2600/stub.bin
+tests/vcs/frobtest.bin
+tests/a8/selftest.bin
+tests/a8/selftest.xex
+hardware/*.kicad_prl
+hardware/exports/*.dsn
+hardware/exports/*.ses
+hardware/exports/freerouting.log

@@ -1,0 +1,299 @@
+{
+ "C14663": {
+  "jlc": {
+   "stock": 34918989,
+   "type": "base",
+   "model": "CC0603KRX7R9BB104"
+  },
+  "lcsc": {
+   "stock": 381000,
+   "model": "CC0603KRX7R9BB104"
+  }
+ },
+ "C1525": {
+  "jlc": {
+   "stock": 26060562,
+   "type": "base",
+   "model": "CL05B104KO5NNNC"
+  },
+  "lcsc": {
+   "stock": 9500,
+   "model": "CL05B104KO5NNNC"
+  }
+ },
+ "C19702": {
+  "jlc": {
+   "stock": 8029585,
+   "type": "base",
+   "model": "CL10A106KP8NNNC"
+  },
+  "lcsc": {
+   "stock": 255240,
+   "model": "CL10A106KP8NNNC"
+  }
+ },
+ "C23733": {
+  "jlc": {
+   "stock": 3863358,
+   "type": "base",
+   "model": "CL05A475MP5NRNC"
+  },
+  "lcsc": {
+   "stock": 826650,
+   "model": "CL05A475MP5NRNC"
+  }
+ },
+ "C1644": {
+  "jlc": {
+   "stock": 925865,
+   "type": "base",
+   "model": "CL10C150JB8NNNC"
+  },
+  "lcsc": {
+   "stock": 178300,
+   "model": "CL10C150JB8NNNC"
+  }
+ },
+ "C15849": {
+  "jlc": {
+   "stock": 11895680,
+   "type": "base",
+   "model": "CL10A105KB8NNNC"
+  },
+  "lcsc": {
+   "stock": 0,
+   "model": "CL10A105KB8NNNC"
+  }
+ },
+ "C2286": {
+  "jlc": {
+   "stock": 9102314,
+   "type": "base",
+   "model": "KT-0603R"
+  },
+  "lcsc": {
+   "stock": 6678800,
+   "model": "KT-0603R"
+  }
+ },
+ "C8678": {
+  "jlc": {
+   "stock": 3565648,
+   "type": "base",
+   "model": "SS34"
+  },
+  "lcsc": {
+   "stock": 2688440,
+   "model": "SS34"
+  }
+ },
+ "C2905419": {
+  "jlc": {
+   "stock": 10517,
+   "type": "expand",
+   "model": "KH-2.54FH-1X12P-H8.5"
+  },
+  "lcsc": {
+   "stock": 9520,
+   "model": "KH-2.54FH-1X12P-H8.5"
+  }
+ },
+ "C165948": {
+  "jlc": {
+   "stock": 190790,
+   "type": "expand",
+   "model": "TYPE-C-31-M-12"
+  },
+  "lcsc": {
+   "stock": 175040,
+   "model": "TYPE-C-31-M-12"
+  }
+ },
+ "C42411119": {
+  "jlc": {
+   "stock": 6307,
+   "type": "expand",
+   "model": "AOTA-B201610S3R3-101-T"
+  },
+  "lcsc": {
+   "stock": 2660,
+   "model": "AOTA-B201610S3R3-101-T"
+  }
+ },
+ "C25804": {
+  "jlc": {
+   "stock": 44135404,
+   "type": "base",
+   "model": "0603WAF1002T5E"
+  },
+  "lcsc": {
+   "stock": 4118200,
+   "model": "0603WAF1002T5E"
+  }
+ },
+ "C25100": {
+  "jlc": {
+   "stock": 324566,
+   "type": "expand",
+   "model": "0402WGF270JTCE"
+  },
+  "lcsc": {
+   "stock": 164900,
+   "model": "0402WGF270JTCE"
+  }
+ },
+ "C23186": {
+  "jlc": {
+   "stock": 12059798,
+   "type": "base",
+   "model": "0603WAF5101T5E"
+  },
+  "lcsc": {
+   "stock": 6892400,
+   "model": "0603WAF5101T5E"
+  }
+ },
+ "C4184": {
+  "jlc": {
+   "stock": 8444333,
+   "type": "base",
+   "model": "0603WAF2002T5E"
+  },
+  "lcsc": {
+   "stock": 4805600,
+   "model": "0603WAF2002T5E"
+  }
+ },
+ "C23228": {
+  "jlc": {
+   "stock": 1024150,
+   "type": "base",
+   "model": "0603WAF6800T5E"
+  },
+  "lcsc": {
+   "stock": 220400,
+   "model": "0603WAF6800T5E"
+  }
+ },
+ "C25105": {
+  "jlc": {
+   "stock": 3864966,
+   "type": "base",
+   "model": "0402WGF330JTCE"
+  },
+  "lcsc": {
+   "stock": 678600,
+   "model": "0402WGF330JTCE"
+  }
+ },
+ "C11702": {
+  "jlc": {
+   "stock": 20261954,
+   "type": "base",
+   "model": "0402WGF1001TCE"
+  },
+  "lcsc": {
+   "stock": 7606500,
+   "model": "0402WGF1001TCE"
+  }
+ },
+ "C21190": {
+  "jlc": {
+   "stock": 30850591,
+   "type": "base",
+   "model": "0603WAF1001T5E"
+  },
+  "lcsc": {
+   "stock": 6082300,
+   "model": "0603WAF1001T5E"
+  }
+ },
+ "C25508": {
+  "jlc": {
+   "stock": 28410,
+   "type": "expand",
+   "model": "4D03WGJ0330T5E"
+  },
+  "lcsc": {
+   "stock": 28000,
+   "model": "4D03WGJ0330T5E"
+  }
+ },
+ "C1996": {
+  "jlc": {
+   "stock": 68323,
+   "type": "expand",
+   "model": "4D03WGJ0104T5E"
+  },
+  "lcsc": {
+   "stock": 68300,
+   "model": "4D03WGJ0104T5E"
+  }
+ },
+ "C318884": {
+  "jlc": {
+   "stock": 620699,
+   "type": "base",
+   "model": "TS-1187A-B-A-B"
+  },
+  "lcsc": {
+   "stock": 313340,
+   "model": "TS-1187A-B-A-B"
+  }
+ },
+ "C39843328": {
+  "jlc": {
+   "stock": 4479,
+   "type": "expand",
+   "model": "RP2354B"
+  },
+  "lcsc": {
+   "stock": 4160,
+   "model": "RP2354B"
+  }
+ },
+ "C113281": {
+  "jlc": {
+   "stock": 15365,
+   "type": "expand",
+   "model": "SN74LVC541APWR"
+  },
+  "lcsc": {
+   "stock": 15365,
+   "model": "SN74LVC541APWR"
+  }
+ },
+ "C7519": {
+  "jlc": {
+   "stock": 38589,
+   "type": "expand",
+   "model": "USBLC6-2SC6"
+  },
+  "lcsc": {
+   "stock": 38625,
+   "model": "USBLC6-2SC6"
+  }
+ },
+ "C5446": {
+  "jlc": {
+   "stock": 951126,
+   "type": "base",
+   "model": "XC6206P332MR-G"
+  },
+  "lcsc": {
+   "stock": 687105,
+   "model": "XC6206P332MR-G"
+  }
+ },
+ "C20625731": {
+  "jlc": {
+   "stock": 4555,
+   "type": "expand",
+   "model": "ABM8-272-T3"
+  },
+  "lcsc": {
+   "stock": 4520,
+   "model": "ABM8-272-T3"
+  }
+ }
+}

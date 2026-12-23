@@ -1,0 +1,316 @@
+(footprint "Atari8_Cart_Edge_30"
+	(version 20241229)
+	(generator "frob_make_fp")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "Atari 8-bit cartridge edge, 15/30 at 2.54 mm: A-S on F.Cu, 1-15 on B.Cu, letter k over number k; position 1 (A/1) right seen from F.Cu, fingers down.  Fingers 1.524 mm, copper 0.6-7.0 mm in.  Tab 39.8 x 21.0 mm.  Hard gold, bevelled.")
+	(tags "atari 400 800 xl xe cartridge edge")
+	(property "Reference" "REF**"
+		(at 0 -18 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Atari8_Cart_Edge_30"
+		(at 0 -16 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(fp_rect
+		(start -19.9 0)
+		(end 19.9 -21)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_rect
+		(start -19.9 0)
+		(end 19.9 -21)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+	)
+	(fp_line
+		(start -19.9 -21)
+		(end -19.9 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -19.9 0)
+		(end 19.9 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 19.9 0)
+		(end 19.9 -21)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -19.9 -21)
+		(end -19.9 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+	)
+	(fp_line
+		(start -19.9 0)
+		(end 19.9 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+	)
+	(fp_line
+		(start 19.9 0)
+		(end 19.9 -21)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+	)
+	(fp_rect
+		(start -19.042 0.2)
+		(end 19.042 -7.5)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+	)
+	(fp_rect
+		(start -19.042 0.2)
+		(end 19.042 -7.5)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+	)
+	(fp_text user "A"
+		(at 17.78 -8.7 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "S"
+		(at -17.78 -8.7 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "1"
+		(at 17.78 -8.7 0)
+		(layer "B.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(fp_text user "15"
+		(at -17.78 -8.7 0)
+		(layer "B.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(pad "A" smd rect
+		(at 17.78 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "1" smd rect
+		(at 17.78 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "B" smd rect
+		(at 15.24 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "2" smd rect
+		(at 15.24 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "C" smd rect
+		(at 12.7 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "3" smd rect
+		(at 12.7 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "D" smd rect
+		(at 10.16 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "4" smd rect
+		(at 10.16 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "E" smd rect
+		(at 7.62 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "5" smd rect
+		(at 7.62 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "F" smd rect
+		(at 5.08 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "6" smd rect
+		(at 5.08 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "H" smd rect
+		(at 2.54 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "7" smd rect
+		(at 2.54 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "J" smd rect
+		(at 0 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "8" smd rect
+		(at 0 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "K" smd rect
+		(at -2.54 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "9" smd rect
+		(at -2.54 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "L" smd rect
+		(at -5.08 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "10" smd rect
+		(at -5.08 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "M" smd rect
+		(at -7.62 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "11" smd rect
+		(at -7.62 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "N" smd rect
+		(at -10.16 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "12" smd rect
+		(at -10.16 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "P" smd rect
+		(at -12.7 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "13" smd rect
+		(at -12.7 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "R" smd rect
+		(at -15.24 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "14" smd rect
+		(at -15.24 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(pad "S" smd rect
+		(at -17.78 -3.8)
+		(size 1.524 6.4)
+		(layers "F.Cu")
+	)
+	(pad "15" smd rect
+		(at -17.78 -3.8)
+		(size 1.524 6.4)
+		(layers "B.Cu")
+	)
+	(embedded_fonts no)
+)

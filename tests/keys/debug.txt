@@ -1,0 +1,21 @@
+wait:200
+text:@OUT@/debug.t0.txt
+"B_9010" RET wait:30
+text:@OUT@/debug.t1.txt
+"P_284" RET wait:30
+text:@OUT@/debug.t2.txt
+"S" RET wait:30
+text:@OUT@/debug.t3.txt
+"S" RET wait:30
+"S" RET wait:30
+text:@OUT@/debug.t4.txt
+"T" RET wait:20
+text:@OUT@/debug.t5.txt
+"B_9010" RET wait:10 "G" RET wait:30
+text:@OUT@/debug.t6.txt
+"X" RET wait:30
+text:@OUT@/debug.t7.txt
+"H" RET wait:10
+text:@OUT@/debug.t8.txt
+shot:@OUT@/debug.t8.png
+quit
