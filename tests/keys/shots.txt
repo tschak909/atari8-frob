@@ -1,0 +1,22 @@
+wait:200
+shot:@OUT@/shot-1-running.png
+"B_9010" RET wait:30
+shot:@OUT@/shot-2-breakpoint.png
+"S" RET wait:30
+"S" RET wait:30
+shot:@OUT@/shot-3-step.png
+"T" RET wait:20
+shot:@OUT@/shot-4-trace.png
+"M_9000" RET wait:20
+shot:@OUT@/shot-5-dump.png
+"B_9045" RET wait:5
+"B" RET wait:10
+shot:@OUT@/shot-6-breaks.png
+"W_85_42" RET wait:20
+"RA_77" RET wait:10
+"P_284" RET wait:20
+"D" RET wait:10
+shot:@OUT@/shot-7-poke-peek.png
+"H" RET wait:10
+shot:@OUT@/shot-8-help.png
+quit

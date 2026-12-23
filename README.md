@@ -14,6 +14,19 @@ joined by shared memory). The board (hardware/) is routed and passes its
 gates (ERC, DRC, a netlist check against docs/design.md, a JLC package).
 No board has been built, and the firmware has not run on an RP2354B.
 
+## Screenshots
+
+Stopped at a breakpoint: the code around the PC, the registers, and the
+2600's RAM as it was at the stop.
+
+![Stopped at a breakpoint](docs/screenshots/shot-2-breakpoint.png)
+
+After a poke, a register change and a peek of INTIM:
+
+![Poke, set register, peek](docs/screenshots/shot-7-poke-peek.png)
+
+All eight are in docs/screenshots, from the rig (`tests/rig.sh shots`).
+
 ## Layout
 
     docs/design.md     the contract: pinouts, maps, registers, protocols, timing

@@ -128,6 +128,16 @@ scen_asmed() {
     check asmed.a5 "EDIT"
 }
 
+scen_shots() {   # not a test: debugger screenshots, 3x, into docs/screenshots
+    echo "shots: debugger screenshots"
+    run shots tests/keys/shots.txt
+    mkdir -p docs/screenshots
+    for f in "$out"/shot-*.png; do
+        magick "$f" -filter point -resize 300% "docs/screenshots/$(basename "$f")"
+    done
+    ls docs/screenshots
+}
+
 scen_selftest() {
     echo "selftest: the 800 self-test (AUTORUN.SYS) against the rig"
     make -C tests/a8 >/dev/null
